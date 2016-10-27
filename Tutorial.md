@@ -37,6 +37,20 @@ else <else-clause>
 ```
 `<cond>` is an expression, and both `<if-clause>` and `<else-clause>` are statements. The else part is optional.
 
+For example:
+```
+if n = 1 then return 5
+else do
+  foo()
+  return 0
+end
+
+if bar() then do
+  baz()
+  foo()
+end
+```
+
 # Blocks
 To combine multiple statements into one, Haumea provides the `do ... end` statement. It works like so:
 ```
