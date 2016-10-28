@@ -164,6 +164,13 @@ NOT
 4
 5
 ```
+If you want that second result, you may use **through** rather than **to**:
+```
+for each x in 1 to 5 do
+  display(y)
+end
+```
+This will result in 1 to 5, _including_ 5 itself!
 
 # Comments
 Haumea currently has just one kind of comment, block comments. You write them by placing your comment in between `/*` and `*/`, `/* like so */`. You can also nest them:
