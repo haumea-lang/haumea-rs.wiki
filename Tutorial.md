@@ -143,13 +143,13 @@ for each x in 0 to 10 by 2 do
   display(x)
 end
 ```
-The by clause is optional, so can also write a for each loop like the following:
+The **by** clause is optional, so can also write a for each loop like the following:
 ```
 for each y in 1 to 5 do
   display(y)
 end
 ```
-The range of numbers looped over is inclusive on the lower bound (the first number), but exclusive on the upper bound (the second number). E.g, the code fragment above would display
+The range of numbers looped over is _inclusive_ on the lower bound (the first number), but _exclusive_ on the upper bound (the second number). E.g, the code fragment above would display
 ```
 1
 2
@@ -164,10 +164,10 @@ NOT
 4
 5
 ```
-If you want that second result, you may use **through** rather than **to**:
+If you want that second result (inclusive), you may use **through** rather than **to**:
 ```
-for each x in 1 to 5 do
-  display(y)
+for each z in 1 to 5 do
+  display(z)
 end
 ```
 This will result in 1 to 5, _including_ 5 itself!
