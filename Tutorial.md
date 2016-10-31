@@ -166,7 +166,7 @@ NOT
 ```
 If you want that second result (inclusive), you may use **through** rather than **to**:
 ```
-for each z in 1 to 5 do
+for each z in 1 through 5 do
   display(z)
 end
 ```
