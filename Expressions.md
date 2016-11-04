@@ -1,5 +1,5 @@
 # Expressions
-Haumea has a rich set of operators which are summarized in the following table, along with their precedence.
+Haumea has a rich set of operators which are summarized in the following table, along with their precedence. This is similar to the typical BIDMAS/PEDMAS system:
 
 Precedence | Operators
 --- | ---
