@@ -1,10 +1,10 @@
 # Conditionals
-Haumea has just one statement for working with conditionals, the if statement. The if statement works like this:
+Haumea has just one statement for working with conditionals, the **if** statement. The if statement works like this:
 ```
 if <cond> then <if-clause>
 else <else-clause>
 ```
-`<cond>` is an expression, and both `<if-clause>` and `<else-clause>` are statements. The else part is optional.
+`<cond>` is an expression, and both `<if-clause>` and `<else-clause>` are statements. The **else** clause is optional.
 
 For example:
 ```
