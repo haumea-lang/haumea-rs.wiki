@@ -2,4 +2,4 @@
   <img src='https://github.com/BookOwl/haumea/blob/master/haumea.png' alt='Haumea'>
 </div>
 
-Welcome to the Haumea wiki! Use the links on the left to learn more about Haumea
+Welcome to the Haumea wiki! Use the links on the left to learn more about Haumea.
