@@ -1,7 +1,7 @@
 # Variables
-Haumea does not currently have global variables, only function local variables. At the moment, all variables are integers, which are just whole numbers.
+Haumea does not currently have global variables, only function local variables. At the moment, **all variables are integers**, which are just whole numbers.
 
-You can declare a variable using the `variable` statement like so:
+You can declare a variable using the **variable** statement like so:
 ```
 variable x
 variable foo
